@@ -1,0 +1,3 @@
+# Encounter angle: 180 head seas, 135 bow-quartering, 90 beam, 45 stern-quartering.
+headings_deg: [180.0, 135.0, 90.0, 45.0]
+speeds_kn: [0.0, 6.0, 12.0]

@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+.ruff_cache/
+.pytest_cache/
+/artifacts/
+/mss/upstream/
+*.onnx
+*.ckpt
+results/**/*_by_seed.csv
+results/**/*_by_cell.csv

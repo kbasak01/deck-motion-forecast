@@ -1,0 +1,28 @@
+# ITTC S-175 container ship, the held-out hull: same reduced-order model, main dimensions and
+# natural periods changed. Not a strip-theory model of the ship. Lengths in metres.
+# tn_s: undamped natural period (s); zeta: damping ratio; gain: dimensionless.
+name: s175
+
+length_m: 175.0
+draft_m: 9.5
+beam_m: 25.4
+
+roll:
+  tn_s: 14.5
+  zeta: 0.05
+  gain: 1.0
+
+pitch:
+  tn_s: 8.5
+  zeta: 0.35
+  gain: 1.0
+
+heave:
+  tn_s: 9.5
+  zeta: 0.30
+  gain: 1.0
+
+# Floors on the roll and pitch heading factors, sqrt(sin(beta)^2 + eps^2) and sqrt(cos(beta)^2 + eps^2).
+# They keep roll in head seas and pitch in beam seas small (-26 dB) instead of exactly zero.
+roll_residual: 0.05
+pitch_residual: 0.05

@@ -1,0 +1,18 @@
+# JONSWAP parameters: significant wave height (m), peak period (s), peak enhancement.
+sea_states:
+  - name: SS3
+    hs_m: 1.0
+    tp_s: 7.5
+    gamma: 3.3
+  - name: SS4
+    hs_m: 1.9
+    tp_s: 8.8
+    gamma: 3.3
+  - name: SS5
+    hs_m: 3.3
+    tp_s: 9.7
+    gamma: 3.3
+  - name: SS6
+    hs_m: 5.0
+    tp_s: 12.4
+    gamma: 3.3

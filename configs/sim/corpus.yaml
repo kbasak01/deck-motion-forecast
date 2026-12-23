@@ -1,0 +1,21 @@
+# Simulated corpus: 4 sea states x 4 headings x 3 speeds x (40 frigate + 8 S175) seeds = 2304
+# realizations of 6000 samples.
+sea_states: sea_states.yaml
+headings: headings.yaml
+
+vessels: [frigate, s175]
+
+seeds_per_cell: 40
+seeds_per_cell_by_vessel:
+  frigate: 40
+  s175: 8
+
+duration_s: 600.0      # stored length, s
+spinup_s: 120.0        # discarded lead-in, s
+fs_hz: 10.0
+
+n_components: 299      # wave components
+w_min_rad_s: 0.2
+w_max_rad_s: 2.5
+# Without jitter the wave record repeats with period 2*pi/dw = 817 s.
+jitter_frequencies: true
