@@ -1,0 +1,7 @@
+name: dlinear_ols
+label: dlinear_ols
+head: point
+quantiles: []
+params:
+  kernel_size: 25
+  ridge: 1.0e-6

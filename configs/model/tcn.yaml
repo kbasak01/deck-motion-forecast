@@ -1,0 +1,9 @@
+name: tcn
+label: tcn
+head: point
+quantiles: []
+params:
+  n_filters: 64
+  kernel_size: 3
+  dilations: [1, 2, 4, 8, 16, 32]
+  dropout: 0.1

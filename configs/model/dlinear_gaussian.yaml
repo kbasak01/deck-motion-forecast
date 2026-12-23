@@ -1,0 +1,7 @@
+name: dlinear
+label: dlinear_gaussian
+head: gaussian
+quantiles: []
+params:
+  kernel_size: 25
+  individual: false

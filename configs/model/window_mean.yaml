@@ -1,0 +1,5 @@
+name: window_mean
+label: window_mean
+head: point
+quantiles: []
+params: {}

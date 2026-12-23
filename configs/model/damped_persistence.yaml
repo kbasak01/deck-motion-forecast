@@ -1,0 +1,5 @@
+name: damped_persistence
+label: damped_persistence
+head: point
+quantiles: []
+params: {}

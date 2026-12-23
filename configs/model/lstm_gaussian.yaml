@@ -1,0 +1,8 @@
+name: lstm
+label: lstm_gaussian
+head: gaussian
+quantiles: []
+params:
+  hidden_size: 128
+  num_layers: 2
+  dropout: 0.1

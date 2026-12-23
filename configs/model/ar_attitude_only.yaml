@@ -1,0 +1,8 @@
+name: ar
+label: ar_attitude_only
+head: point
+quantiles: []
+params:
+  order: 40
+  ridge: 1.0e-6
+  n_input_used: 3

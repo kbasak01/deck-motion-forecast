@@ -1,0 +1,11 @@
+# Same task on the simulated IMU channels (attitude noise and bias, integrated heave).
+fs_hz: 10.0
+lookback: 200                          # 20 s
+horizons: [10, 20, 30, 50, 100, 150]   # 1, 2, 3, 5, 10, 15 s
+# target_dofs must be a prefix of input_channels.
+target_dofs: [roll, pitch, heave, roll_rate, pitch_rate, heave_rate]
+input_channels: [roll, pitch, heave, roll_rate, pitch_rate, heave_rate]
+stride: 5                              # samples between windows
+observation_mode: imu
+revin: false                           # reversible instance normalisation (SGD models)
+condition_on_sea_state: false          # append a one-hot sea-state indicator to the inputs

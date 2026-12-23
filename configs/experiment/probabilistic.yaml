@@ -1,0 +1,29 @@
+# Interval heads (quantile and Gaussian) on the DLinear, TCN and LSTM backbones.
+name: probabilistic
+data: ../data/default.yaml
+models:
+  - ../model/persistence.yaml
+  - ../model/window_mean.yaml
+  - ../model/damped_persistence.yaml
+  - ../model/ar_p20.yaml
+  - ../model/dlinear_ols.yaml
+  - ../model/dlinear_quantile.yaml
+  - ../model/dlinear_gaussian.yaml
+  - ../model/tcn_quantile.yaml
+  - ../model/tcn_gaussian.yaml
+  - ../model/lstm_quantile.yaml
+  - ../model/lstm_gaussian.yaml
+
+train:
+  epochs: 60
+  batch_size: 1024
+  lr: 2.0e-3
+  weight_decay: 1.0e-4
+  warmup_frac: 0.05
+  grad_clip: 1.0
+  patience: 15
+  amp_dtype: bf16
+  num_workers: 16
+
+seeds: [0, 1, 2]
+regimes: [id, unseen_seastate, unseen_heading, unseen_vessel]

@@ -1,0 +1,7 @@
+name: dlinear
+label: dlinear
+head: point
+quantiles: []
+params:
+  kernel_size: 25
+  individual: false

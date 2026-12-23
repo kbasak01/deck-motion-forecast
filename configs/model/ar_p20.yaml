@@ -1,0 +1,7 @@
+name: ar
+label: ar20
+head: point
+quantiles: []
+params:
+  order: 20
+  ridge: 1.0e-6

@@ -1,0 +1,8 @@
+name: lstm
+label: lstm
+head: point
+quantiles: []
+params:
+  hidden_size: 128
+  num_layers: 2
+  dropout: 0.1

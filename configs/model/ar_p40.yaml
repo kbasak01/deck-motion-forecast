@@ -1,0 +1,7 @@
+name: ar
+label: ar40
+head: point
+quantiles: []
+params:
+  order: 40
+  ridge: 1.0e-6

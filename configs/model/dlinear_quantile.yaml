@@ -1,0 +1,7 @@
+name: dlinear
+label: dlinear_quantile
+head: quantile
+quantiles: [0.05, 0.1625, 0.275, 0.3875, 0.5, 0.6125, 0.725, 0.8375, 0.95]
+params:
+  kernel_size: 25
+  individual: false
