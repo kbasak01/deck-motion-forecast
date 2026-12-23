@@ -1,0 +1,31 @@
+# S-175 motion from the MSS strip-theory RAOs, in the same SS5 sea state as the corpus.
+sea_state:
+  name: SS5
+  hs_m: 3.3
+  tp_s: 9.7
+  gamma: 3.3
+
+headings_deg: [180.0, 135.0]   # 0 following, 180 head seas
+speeds_kn: [0.0, 6.0, 12.0]
+seeds: [0, 1, 2]
+
+record:
+  fs_hz: 10.0
+  duration_s: 600.0
+  t_start_s: 120.0     # the corpus starts after a 120 s spin-up
+
+# `mss`: frequency bins of waveDirectionalSpectrum.m. `corpus`: the bins of the training corpus.
+grids:
+  n_components: 299
+  corpus_band_rad_s: [0.2, 2.5]
+  mss_omega_max_rad_s: 2.5
+
+vessel:
+  mat_path: mss/upstream/HYDRO/vessels_shipx/s175/s175.mat
+  speed_index: 0     # zero-speed RAO table; speed enters through the encounter frequency
+
+# Tolerance on the realized Hs and Tz of the wave field.
+match_tolerance:
+  hs_rel: 0.05
+  tz_rel: 0.05
+  tz_over_tp: 0.778
